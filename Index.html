@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleRack | Streetwear Store</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">STYLE<span>RACK.</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li> <a href="#cart">
+             Cart (<span id="cart-count">0</span>)</a></li></ul>
+             <a href="#collections" class="nav-btn">SHOP NOW</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">NEW SEASON / NEW ENERGY</p>
+
+                <h2>WEAR YOUR<br>
+                    <span>ATTITUDE.</span>
+                </h2>
+
+                <p class="hero-description">
+                    Discover your style. Define your identity.
+                    Explore the latest streetwear collection.
+                </p>
+
+                <a href="#collections" class="shop-btn">
+                    EXPLORE COLLECTION
+                </a>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section class="collections" id="collections">
+            <h2>OUR COLLECTION</h2>
+            <p class="section-subtitle">
+                FIND YOUR FIT. OWN YOUR STYLE.
+            </p>
+
+            <div class="product-container" id="product-container">
+                <!-- Products will be added using JavaScript -->
+            </div>
+        </section>
+
+        <!-- Shopping Cart -->
+        <section class="cart-section" id="cart">
+            <h2>YOUR CART</h2>
+
+            <div id="cart-items">
+                <p>Your cart is currently empty.</p>
+            </div>
+
+            <div class="cart-total">
+                TOTAL: ₹<span id="total-price">0</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h2>STYLERACK.</h2>
+        <p>STYLE IS A STATEMENT. MAKE YOURS.</p>
+        <p>© 2026 StyleRack. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
